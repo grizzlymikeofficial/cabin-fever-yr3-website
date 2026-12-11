@@ -67,11 +67,13 @@
 
       <div class="overlay__body">
         {#if activeId === 'about'}
-          <p class="overlay__value">cabin fever is festival for off-trail music, held annually in jackson hole, wyoming.</p>          
+          <p class="overlay__value">cabin fever is festival for out of bounds music, held annually in jackson hole, wyoming.</p>          
       
           <p class="overlay__value overlay__value--muted">april 30th - may 2nd 2027</p>
-          <p class="overlay__value overlay__value--muted">tickets presale november 27th (prior guests via email)</p>
-          <p class="overlay__value overlay__value--muted">general sale december 4th (via shopify page)</p>
+          <p class="overlay__value overlay__value--muted">general sale december 11th</p>
+          <p class="overlay__value overlay__value--muted">tickets : <a href="https://cabinfeverwy.myshopify.com">jacksonrave.com/tickets</a></p>
+          <p class="overlay__value overlay__value--muted">travel, schedule, more info : <a href="/#faqs">jacksonrave.com/faqs</a></p>
+          
         {:else if activeId === 'contact'}
           <p class="overlay__value">
             text @

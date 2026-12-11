@@ -45,11 +45,11 @@ music will play all weekend long
 
 ## transportation
 
-we recommend planning to drive or carpool to the site. very limited taxi / uber availability
+closest airports are jackson hole airport (JAC) + idaho falls (IDA). we recommend planning to drive or carpool to the site. very limited taxi / uber availability
 
+- **flying in** :  venue is 45-60 minutes from jackson hole airport (JAC) — 1.5hrs from idaho falls (IDA) — 4hrs from salt lake city (SLC). we recommend you fly in friday and arrange transportation in advance
 - **driving in** :  venue is a 30-45 minute drive from jackson hole. there is ample parking onsite
 - **carpools** :  a rideshare sheet will be sent to ticket holders via email ~1 month before the event to coordinate carpools
-- **flying in** :  venue is 45-60 minutes from jackson hole airport (JAC) — 1.5hrs from idaho falls (IDA) — 4hrs from salt lake city (SLC). we recommend you fly in friday and arrange transportation in advance
 - **uber / taxi service** :  uber / taxis are inconsistent in rural idaho. we recommend scheduling these 2+ days in advance via local services
 
 ## phones + wifi
