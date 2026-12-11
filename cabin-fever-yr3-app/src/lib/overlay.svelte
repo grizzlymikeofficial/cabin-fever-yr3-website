@@ -67,7 +67,7 @@
 
       <div class="overlay__body">
         {#if activeId === 'about'}
-          <p class="overlay__value">cabin fever is a diy event for out of bounds music held annually near jackson hole, wyoming.</p>          
+          <p class="overlay__value">cabin fever is a diy event for outer-bounds music held annually near jackson hole, wyoming.</p>          
           <p class="overlay__value overlay__value--muted">april 30th - may 2nd 2027</p>
           <p class="overlay__value overlay__value--muted">ticket sales on december 11th</p>
           <p class="overlay__value overlay__value--muted">tickets : <a href="https://cabinfeverwy.myshopify.com">jacksonrave.com/tickets</a></p>
